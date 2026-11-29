@@ -132,7 +132,7 @@ export default function App() {
   />
 </div>
 
-              <div className="mt-[-5px] flex items-center gap-[5px]">
+              <div className=" flex items-center gap-[5px]">
   <p className="whitespace-nowrap text-[12px] font-medium">
     UPI ID: {receiverUPI || "Enter UPI ID"}
   </p>
