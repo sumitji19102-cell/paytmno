@@ -137,11 +137,7 @@ export default function App() {
     UPI ID: {receiverUPI || "Enter UPI ID"}
   </p>
 
-  <img
-    src="https://i.ibb.co/6c1HywhW/Paytm-logo.png"
-    alt="UPI Logo"
-    className="h-[40px] w-[40px] object-contain"
-  />
+  
 </div>
             </div>
 
@@ -191,10 +187,10 @@ export default function App() {
 
 
   <p className="text-[12px] font-medium">
-    Airtel Payments Bank - 6759
+    Airtel Payments Bank - 9688
   </p>
     <img
-    src="https://i.ibb.co/MySwSHnt/Airtel-SUi-R2r4b.jpg"
+    src="https://i.ibb.co/270K8Yx8/p-ZLh-Uu-Mtc-PAfd-RTut-JBCp6.jpg"
     alt="Bank Logo"
     className="h-[12px] w-[12px] rounded-full object-contain"
   />
