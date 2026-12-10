@@ -234,26 +234,6 @@ export default function App() {
 </div>
 
 
-<div className="mx-[12px] mt-[-50px] rounded-[13px] border border-[#e8e8e8] px-[12px] pt-[17px] pb-[16px] flex items-center gap-[12px] cursor-pointer">
-
-  {/* Location Icon */}
-  <IoLocationOutline
-    className="text-[#222222] shrink-0"
-    size={32}
-  />
-
-  {/* Text */}
-  <span className="ml-4 text-[18px] font-medium text-[#222222] font-sans whitespace-nowrap">
-    View Payment Location
-  </span>
-
-  {/* Right Arrow */}
-  <MdOutlineKeyboardArrowRight
-    className="ml-auto text-[#222222] shrink-0"
-    size={30}
-  />
-
-</div>
 
 
       {/* Two Input Boxes */}
