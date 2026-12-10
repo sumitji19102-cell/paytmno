@@ -1,5 +1,7 @@
 
 "use client";
+import { IoLocationOutline } from "react-icons/io5";
+import { MdOutlineKeyboardArrowRight } from "react-icons/md";
 
 import React, { useState, useEffect } from "react";
 
@@ -231,6 +233,29 @@ export default function App() {
   />
 </div>
 
+
+<div className="mx-[12px] mt-[-50px] rounded-[13px] border border-[#e8e8e8] px-[12px] pt-[17px] pb-[16px] flex items-center gap-[12px] cursor-pointer">
+
+  {/* Location Icon */}
+  <IoLocationOutline
+    className="text-[#222222] shrink-0"
+    size={32}
+  />
+
+  {/* Text */}
+  <span className="ml-4 text-[18px] font-medium text-[#222222] font-sans whitespace-nowrap">
+    View Payment Location
+  </span>
+
+  {/* Right Arrow */}
+  <MdOutlineKeyboardArrowRight
+    className="ml-auto text-[#222222] shrink-0"
+    size={30}
+  />
+
+</div>
+
+
       {/* Two Input Boxes */}
       <div className="mx-4 mb-4 mt-52 rounded-xl border border-gray-200 bg-gray-50 p-4 space-y-3">
 
@@ -267,7 +292,7 @@ export default function App() {
         </div>
 
       </div>
-       
+    
     </div>
   );
 }
