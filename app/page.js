@@ -134,7 +134,7 @@ export default function App() {
   />
 </div>
 
-              <div className="mt-[-5px] flex items-center gap-[5px]">
+              <div className=" flex items-center gap-[5px]">
   <p className="whitespace-nowrap text-[12px] font-medium">
     UPI ID: {receiverUPI || "Enter UPI ID"}
   </p>
@@ -194,7 +194,7 @@ export default function App() {
     <img
     src="https://i.ibb.co/270K8Yx8/p-ZLh-Uu-Mtc-PAfd-RTut-JBCp6.jpg"
     alt="Bank Logo"
-    className="h-[12px] w-[12px] rounded-full object-contain"
+    className="h-[22px] w-[22px] rounded-full object-contain"
   />
 </div>
 
