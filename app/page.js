@@ -1,9 +1,10 @@
 
 "use client";
-import { IoLocationOutline } from "react-icons/io5";
-import { MdOutlineKeyboardArrowRight } from "react-icons/md";
+
 
 import React, { useState, useEffect } from "react";
+import { IoIosArrowDown } from "react-icons/io";
+
 
 export default function App() {
   const generateReference = () => {
@@ -62,7 +63,7 @@ export default function App() {
 
    
       {/* Top Header */}
-      <header className="flex mt-9 h-[55px] items-center justify-between px-[13px]">
+      <header className="flex mt-13 h-[55px] items-center justify-between px-[13px]">
         <div className="flex items-center gap-[10px]">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
             <path d="M15 18L9 12L15 6M9 12H22"
@@ -134,7 +135,7 @@ export default function App() {
   />
 </div>
 
-              <div className=" flex items-center gap-[5px]">
+              <div className="mt-1 flex items-center gap-[5px]">
   <p className="whitespace-nowrap text-[12px] font-medium">
     UPI ID: {receiverUPI || "Enter UPI ID"}
   </p>
@@ -189,7 +190,7 @@ export default function App() {
 
 
   <p className="text-[12px] font-medium">
-    Airtel Payments Bank - 9688
+    Jio Payments Bank - 9688
   </p>
     <img
     src="https://i.ibb.co/270K8Yx8/p-ZLh-Uu-Mtc-PAfd-RTut-JBCp6.jpg"
@@ -210,6 +211,75 @@ export default function App() {
               <span className="text-[12px] text-blue-800 font-bold">Copy</span>
             </p>
           </div>
+<div className="flex text-[13px] items-center gap-2 text-blue-800 mt-2">Payment Details <IoIosArrowDown />
+</div>
+<div className="w-full bg-white px-[10px] py-[10px]">
+
+  <div className="flex">
+
+    {/* Continuous Timeline */}
+    <div className="flex flex-col items-center shrink-0">
+
+      {/* Step 1 */}
+      <div className="flex h-[13px] w-[13px] items-center justify-center rounded-full bg-[#2DBD87] shrink-0">
+        <svg viewBox="0 0 24 24" fill="none"
+          className="h-[9px] w-[9px]"
+          stroke="white" strokeWidth="3.5"
+          strokeLinecap="round" strokeLinejoin="round">
+          <path d="M5 12.5L10 17L20 7" />
+        </svg>
+      </div>
+
+      <div className="w-[1px] flex-1 bg-[#E5E5E5]" />
+
+      {/* Step 2 */}
+      <div className="flex h-[13px] w-[13px] items-center justify-center rounded-full bg-[#2DBD87] shrink-0">
+        <svg viewBox="0 0 24 24" fill="none"
+          className="h-[9px] w-[9px]"
+          stroke="white" strokeWidth="3.5"
+          strokeLinecap="round" strokeLinejoin="round">
+          <path d="M5 12.5L10 17L20 7" />
+        </svg>
+      </div>
+
+      <div className="w-[1px] flex-1 bg-[#E5E5E5]" />
+
+      {/* Step 3 */}
+      <div className="flex h-[13px] w-[13px] items-center justify-center rounded-full bg-[#2DBD87] shrink-0">
+        <svg viewBox="0 0 24 24" fill="none"
+          className="h-[9px] w-[9px]"
+          stroke="white" strokeWidth="3.5"
+          strokeLinecap="round" strokeLinejoin="round">
+          <path d="M5 12.5L10 17L20 7" />
+        </svg>
+      </div>
+
+    </div>
+
+    {/* Text Content */}
+    <div className="ml-[12px] flex flex-col gap-[19px]">
+
+      <p className="text-[13px] leading-[1.35] font-medium tracking-[0.2px] text-[#292929]">
+        Payment Started by Aneesh Kumar Maury
+      </p>
+
+      <p className="text-[13px] leading-[1.35] font-medium tracking-[0.2px] text-[#292929]">
+        Money transferred from Your Jio Payments Bank A/c - 9688
+      </p>
+
+      <p className="text-[13px] leading-[1.35] font-medium tracking-[0.2px] text-[#292929]">
+        Payment Received by {receiverName}
+      </p>
+
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
         </section>
 
         
@@ -225,12 +295,14 @@ export default function App() {
 
       </div>
 
- <div className="overflow-hidden rounded-xl">
-  <img
-    src="https://i.ibb.co/spYCgmS9/file-0000000098888211aaad493b2e530d05.png"
-    alt="Poster"
-    className="w-full h-[55px] object-contain"
-  />
+<div className="fixed bottom-0 left-0 z-50 w-full bg-white px-0 py-[1px]">
+  <div className="overflow-hidden rounded-xl">
+    <img
+      src="https://i.ibb.co/spYCgmS9/file-0000000098888211aaad493b2e530d05.png"
+      alt="Poster"
+      className="w-full h-[55px] object-contain"
+    />
+  </div>
 </div>
 
 
