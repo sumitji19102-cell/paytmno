@@ -264,7 +264,7 @@ export default function App() {
       </p>
 
       <p className="text-[13px] leading-[1.35] font-medium tracking-[0.2px] text-[#292929]">
-        Money transferred from Your Jio Payments Bank A/c - 9688
+        Money transferred from Aneesh Kumar Maury&apos;s Jio Payments Bank A/c - 9688
       </p>
 
       <p className="text-[13px] leading-[1.35] font-medium tracking-[0.2px] text-[#292929]">
