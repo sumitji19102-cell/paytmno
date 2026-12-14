@@ -58,6 +58,11 @@ export default function App() {
     .slice(0, 2)
     .toUpperCase() || "TM";
 
+  const maskedUPI = receiverUPI.trim().replace(
+  /^(\d{6})(\d{4})(@.*)?$/,
+  "******$2$3"
+);
+
   return (
     <div className="min-h-screen w-full bg-white font-sans text-[#292929] overflow-x-hidden">
 
@@ -137,9 +142,8 @@ export default function App() {
 
               <div className="mt-1 flex items-center gap-[5px]">
   <p className="whitespace-nowrap text-[12px] font-medium">
-    UPI ID: {receiverUPI || "Enter UPI ID"}
-  </p>
-
+  UPI ID: {maskedUPI || "Enter UPI ID"}
+</p>
   
 </div>
             </div>
